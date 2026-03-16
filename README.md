@@ -1,4 +1,6 @@
-# Cur-E
+# Constrained Unseen Recovery Estimator (CUR-Estimator)
+
+Towards reliable missing data imputation for commercial aero-engine degradation process
 
 中文说明见 [README.zh-CN.md](README.zh-CN.md).
 
