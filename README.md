@@ -4,6 +4,11 @@ Towards reliable missing data imputation for commercial aero-engine degradation 
 
 中文说明见 [README.zh-CN.md](README.zh-CN.md).
 
+Paper: *CUR-Estimator (CUR-E): Towards Reliable Missing Data Imputation for Aero-Engine Degradation Process*  
+DOI: [10.1016/j.neucom.2025.130876](https://doi.org/10.1016/j.neucom.2025.130876)  
+Repository: [github.com/haozewu/cur-estimator](https://github.com/haozewu/cur-estimator)  
+PyPI: [pypi.org/project/cur-estimator](https://pypi.org/project/cur-estimator/)
+
 Cur-E imputation package with release-oriented packaging.
 
 `cur-estimator` is a Python package distilled from the original experimental codebase. The packaged implementation follows the `algs04/Propose_Alg.py` direction and keeps the release focused on the Cur-E method itself. This repository is still a simplified release package rather than a full reproduction of the original research environment.
@@ -16,6 +21,23 @@ The Cur-E pipeline implemented here includes:
 - pchip-based interpolation regularization during training
 - NumPy-based training and inference API
 - a standalone `demo.py` entry for direct execution
+
+## Citation
+
+If you use this package in research or engineering work, please cite:
+
+```bibtex
+@article{wu2025cur,
+  title   = {CUR-Estimator (CUR-E): Towards Reliable Missing Data Imputation for Aero-Engine Degradation Process},
+  author  = {Wu, Haoze and Zhong, Shisheng and Zhao, Minghang and Fu, Xuyun and Zhang, Yongjian and Fu, Song},
+  journal = {Neurocomputing},
+  volume  = {649},
+  pages   = {130876},
+  year    = {2025},
+  doi     = {10.1016/j.neucom.2025.130876},
+  url     = {https://doi.org/10.1016/j.neucom.2025.130876}
+}
+```
 
 ## Installation
 

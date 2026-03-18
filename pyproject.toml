@@ -26,6 +26,13 @@ classifiers = [
   "Intended Audience :: Science/Research"
 ]
 
+[project.urls]
+Homepage = "https://wuhz.net/pub/cure"
+Repository = "https://github.com/haozewu/cur-estimator"
+Issues = "https://github.com/haozewu/cur-estimator/issues"
+PyPI = "https://pypi.org/project/cur-estimator/"
+Paper = "https://doi.org/10.1016/j.neucom.2025.130876"
+
 [project.optional-dependencies]
 dev = [
   "build>=1.2.1",

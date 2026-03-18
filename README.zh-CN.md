@@ -4,6 +4,11 @@
 
 英文说明见 [README.md](README.md)。
 
+论文：*CUR-Estimator (CUR-E): Towards Reliable Missing Data Imputation for Aero-Engine Degradation Process*  
+DOI：[10.1016/j.neucom.2025.130876](https://doi.org/10.1016/j.neucom.2025.130876)  
+仓库地址：[github.com/haozewu/cur-estimator](https://github.com/haozewu/cur-estimator)  
+PyPI 地址：[pypi.org/project/cur-estimator](https://pypi.org/project/cur-estimator/)
+
 `cur-estimator` 是一个 Python 时序缺失值插补包，从原始实验代码中整理提炼而来。这个仓库提供的是当前代码路径下可发布、可复用的精简版本，而不是对原始研究系统全部细节的完整逐项复现。
 
 当前实现的 Cur-E 流程包括：
@@ -12,6 +17,23 @@
 - 训练阶段基于 PCHIP 的插值正则
 - 基于 NumPy 的训练与推理接口
 - 可直接运行的独立 `demo.py` 示例入口
+
+## 引用
+
+如果你在研究或工程工作中使用了这个包，请引用：
+
+```bibtex
+@article{wu2025cur,
+  title   = {CUR-Estimator (CUR-E): Towards Reliable Missing Data Imputation for Aero-Engine Degradation Process},
+  author  = {Wu, Haoze and Zhong, Shisheng and Zhao, Minghang and Fu, Xuyun and Zhang, Yongjian and Fu, Song},
+  journal = {Neurocomputing},
+  volume  = {649},
+  pages   = {130876},
+  year    = {2025},
+  doi     = {10.1016/j.neucom.2025.130876},
+  url     = {https://doi.org/10.1016/j.neucom.2025.130876}
+}
+```
 
 ## 安装
 
