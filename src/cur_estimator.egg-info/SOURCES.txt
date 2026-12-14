@@ -4,6 +4,7 @@ pyproject.toml
 src/cur_e/__init__.py
 src/cur_e/data.py
 src/cur_e/interpolation.py
+src/cur_e/legacy.py
 src/cur_e/metrics.py
 src/cur_e/model.py
 src/cur_e/modules.py
@@ -12,3 +13,4 @@ src/cur_estimator.egg-info/SOURCES.txt
 src/cur_estimator.egg-info/dependency_links.txt
 src/cur_estimator.egg-info/requires.txt
 src/cur_estimator.egg-info/top_level.txt
+tests/test_cur_e.py

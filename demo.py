@@ -52,7 +52,7 @@ def load_csv_as_series(csv_path: Path, n_steps: int) -> tuple[np.ndarray, np.nda
     timestamp_column = next((col for col in df.columns if str(col).lower() == "timestamp"), None)
     timestamps = None
     if timestamp_column is not None:
-        timestamps = df[timestamp_column].to_numpy(dtype=np.float32)
+        timestamps = df[timestamp_column].to_numpy()
         df = df.drop(columns=[timestamp_column])
 
     values = df.to_numpy(dtype=np.float32)
@@ -72,7 +72,7 @@ def load_csv_as_series(csv_path: Path, n_steps: int) -> tuple[np.ndarray, np.nda
     X = values.reshape(-1, n_steps, values.shape[1]).astype(np.float32)
     timestamp_array = None
     if timestamps is not None:
-        timestamp_array = timestamps.reshape(-1, n_steps).astype(np.float32)
+        timestamp_array = timestamps.reshape(-1, n_steps)
     return X.copy(), X.copy(), timestamp_array
 
 
@@ -86,7 +86,7 @@ def main() -> None:
     parser.add_argument("--epochs", type=int, default=5, help="Training epochs.")
     parser.add_argument("--batch-size", type=int, default=16, help="Batch size.")
     parser.add_argument("--hidden-size", type=int, default=64, help="ITIN hidden size.")
-    parser.add_argument("--alpha", type=float, default=1.2, help="Cur-E interpolation regularization weight.")
+    parser.add_argument("--alpha", type=float, default=0.6, help="PCHIP weight in [0, 1].")
     parser.add_argument("--seed", type=int, default=2024)
     args = parser.parse_args()
 
@@ -123,13 +123,14 @@ def main() -> None:
         batch_size=args.batch_size,
         epochs=args.epochs,
         alpha=args.alpha,
+        seed=args.seed,
     )
 
     print(f"Data source: {data_source}")
     print(f"Input shape: {X_missing.shape}")
     print("Training Cur-E...")
     model.fit(
-        train_X=X_missing,
+        train_X=val["X"],
         train_timestamps=timestamps,
         val_X=val["X"],
         val_timestamps=val.get("timestamps"),

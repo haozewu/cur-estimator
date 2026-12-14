@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cur-estimator"
-version = "0.1.0"
-description = "Cur-E: release-oriented imputation package distilled from the Propose_Alg path."
+version = "0.2.0"
+description = "CUR-Estimator for time series imputation with cross-feature interval attention and PCHIP guidance."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "Apache-2.0"
+license = { text = "Apache-2.0" }
 authors = [
   { name = "haoze" }
 ]
